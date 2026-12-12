@@ -49,10 +49,11 @@
 
 ## Как запустить
 
-1. Python 3.12+ (проект проверен на 3.14) и зависимости:
+1. Python 3.12+ (проект проверен на 3.14.5) и зависимости:
    ```bash
-   pip install torch transformers scikit-learn pandas numpy matplotlib seaborn \
-               gensim nltk pymorphy3 tokenizers tqdm
+   pip install -r requirements.txt
+   # для GPU-сборки torch (рекомендуется):
+   #   pip install torch --index-url https://download.pytorch.org/whl/cu124
    ```
 2. Положить рядом с ноутбуками CSV из KazSAnDRA:
    `train_score_clsf.csv`, `valid_score_clsf.csv`, `test_score_clsf.csv`,
