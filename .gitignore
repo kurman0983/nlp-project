@@ -21,9 +21,10 @@ matplotlib-*/
 artifacts/best_*/
 artifacts/*.pt
 artifacts/*.json
-
+artifacts/*.safetensors
 # ─────────────────────────────── черновики ───────────────────────────────
 Untitled-1_before_changes.ipynb
 Untitled-1_partial_run.ipynb
 nb_dump.txt
 text
+artifacts/transfer_*/
