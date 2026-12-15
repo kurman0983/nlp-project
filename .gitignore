@@ -22,6 +22,7 @@ artifacts/best_*/
 artifacts/*.pt
 artifacts/*.json
 artifacts/*.safetensors
+artifacts/*.png
 # ─────────────────────────────── черновики ───────────────────────────────
 Untitled-1_before_changes.ipynb
 Untitled-1_partial_run.ipynb
