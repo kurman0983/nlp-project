@@ -10,11 +10,13 @@ __pycache__/
 
 # ─────────────────────── кэши моделей и служебные папки ───────────────────────
 .hf_home/
+.hf_cache/
 .mplconfig/
 .jupyter_runtime/
 .tmp_pip/
 torchinductor_*/
 matplotlib-*/
+backup/
 
 # ─────────────────────────── артефакты обучения ───────────────────────────
 # веса моделей весят гигабайты и воспроизводятся запуском ноутбука
@@ -29,3 +31,8 @@ Untitled-1_partial_run.ipynb
 nb_dump.txt
 text
 artifacts/transfer_*/
+
+outputs/
+*.safetensors
+*.bin
+*.pt
