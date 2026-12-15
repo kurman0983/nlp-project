@@ -5,7 +5,7 @@
   "cls_token": "<s>",
   "eos_token": "</s>",
   "is_local": false,
-  "local_files_only": false,
+  "local_files_only": true,
   "mask_token": "<mask>",
   "model_max_length": 512,
   "pad_token": "<pad>",
