@@ -39,3 +39,10 @@ outputs/
 *.bin
 *.pt
 *.csv
+full.csv
+test_polarity_clsf.csv
+test_score_clsf.csv
+train_polarity_clsf.csv
+train_score_clsf.csv
+valid_polarity_clsf.csv
+valid_score_clsf.csv
