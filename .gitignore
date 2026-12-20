@@ -7,7 +7,6 @@ venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-*.csv
 
 # ─────────────────────── кэши моделей и служебные папки ───────────────────────
 .hf_home/
@@ -38,11 +37,3 @@ outputs/
 *.safetensors
 *.bin
 *.pt
-*.csv
-full.csv
-test_polarity_clsf.csv
-test_score_clsf.csv
-train_polarity_clsf.csv
-train_score_clsf.csv
-valid_polarity_clsf.csv
-valid_score_clsf.csv
