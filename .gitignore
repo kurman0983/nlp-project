@@ -7,6 +7,7 @@ venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+*.csv
 
 # ─────────────────────── кэши моделей и служебные папки ───────────────────────
 .hf_home/
@@ -17,7 +18,7 @@ __pycache__/
 torchinductor_*/
 matplotlib-*/
 backup/
-
+backup/project_backup_2026-12-14.zip
 # ─────────────────────────── артефакты обучения ───────────────────────────
 # веса моделей весят гигабайты и воспроизводятся запуском ноутбука
 artifacts/best_*/
@@ -25,14 +26,16 @@ artifacts/*.pt
 artifacts/*.json
 artifacts/*.safetensors
 artifacts/*.png
+figures/*.png
 # ─────────────────────────────── черновики ───────────────────────────────
 Untitled-1_before_changes.ipynb
 Untitled-1_partial_run.ipynb
 nb_dump.txt
 text
 artifacts/transfer_*/
-*.csv
+
 outputs/
 *.safetensors
 *.bin
 *.pt
+*.csv
