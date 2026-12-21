@@ -1,14 +1,10 @@
-# ─────────────────────────────── данные ───────────────────────────────
-# Датасет KazSAnDRA публичный — исходные CSV и разбиения в репозиторий не кладём.
 splits/
 
-# ─────────────────────────────── окружение ───────────────────────────────
 venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# ─────────────────────── кэши моделей и служебные папки ───────────────────────
 .hf_home/
 .hf_cache/
 .mplconfig/
@@ -18,15 +14,14 @@ torchinductor_*/
 matplotlib-*/
 backup/
 backup/project_backup_2026-12-14.zip
-# ─────────────────────────── артефакты обучения ───────────────────────────
-# веса моделей весят гигабайты и воспроизводятся запуском ноутбука
+
 artifacts/best_*/
 artifacts/*.pt
 artifacts/*.json
 artifacts/*.safetensors
 artifacts/*.png
 figures/*.png
-# ─────────────────────────────── черновики ───────────────────────────────
+
 Untitled-1_before_changes.ipynb
 Untitled-1_partial_run.ipynb
 nb_dump.txt
